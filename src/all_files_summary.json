@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Main Motoko actor defining a Watch type and CRUD operations (addWatch, getWatch, getAllWatches, getWatchesByBrand) with in-memory storage using a Map and blob-storage mixin for image handling.",
+  "feature_evidence.json": "Feature evidence report documenting the removal of the 'Add Watch' navigation link from the Layout component header with high confidence.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files describing the React application structure, components, pages, hooks, styling, and PWA configuration for a luxury watch gallery.",
+  "frontend/index.css": "Tailwind CSS configuration with custom CSS variables defining a luxury color palette using OKLCH values for light and dark modes with gold, charcoal, and cream tones.",
+  "frontend/index.html": "HTML entry point with PWA manifest, theme color, apple-touch-icon, and 'Elite Chrono' title.",
+  "frontend/public/manifest.json": "PWA manifest defining 'Elite Chrono' as a standalone app with luxury gold theme color and icon references for 192x192 and 512x512 sizes.",
+  "frontend/public/service-worker.js": "Service worker implementing cache-first strategy for static assets and network-first for API calls, enabling offline PWA functionality with cache management.",
+  "frontend/src/App.tsx": "Main app component configuring TanStack Router with routes for homepage, watch detail, and add watch pages, all wrapped in the Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout component with luxury-styled header containing 'Elite Chrono' branding and 'Collection' navigation link only, plus footer with attribution and copyright.",
+  "frontend/src/components/WatchCard.tsx": "Reusable watch card component displaying watch image, brand, name, and price in a clickable card that navigates to the detail page.",
+  "frontend/src/hooks/useActor.ts": "React hook managing the backend actor instance with authentication support via Internet Identity, handling actor creation and query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook providing Internet Identity authentication with login, logout, and identity state management using AuthClient.",
+  "frontend/src/hooks/useMutations.ts": "React Query mutation hook for adding watches to the backend with automatic cache invalidation on success.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for fetching watch data including getAllWatches, getWatch by ID, and getWatchesByBrand from the backend actor.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom luxury-themed color palette (gold, champagne, charcoal, cream) for both light and dark modes, using OKLCH color space and defining CSS custom properties for UI components.",
+  "frontend/src/main.tsx": "Application entry point that renders the React app with QueryClient for data fetching and InternetIdentityProvider for authentication context.",
+  "frontend/src/pages/AddWatchPage.tsx": "Form page for adding new watches with fields for brand, name, description, price, and image upload; includes image preview, upload progress tracking, and uses ExternalBlob for image handling.",
+  "frontend/src/pages/HomePage.tsx": "Landing page displaying a hero section with luxury watch imagery and a grid of watch cards fetched from the backend; includes loading skeletons and error handling.",
+  "frontend/src/pages/WatchDetailPage.tsx": "Individual watch detail page showing full product information including image, brand, name, description, and price with luxury styling and navigation back to collection.",
+  "frontend/tailwind.config.js": "Tailwind configuration extending the theme with custom luxury colors (gold, champagne, charcoal, cream), custom fonts (Inter, Playfair Display), and design tokens for consistent styling across the application.",
+  "project_state.json": "Project metadata tracking implemented features including homepage, watch details, luxury design, PWA configuration, Internet Identity authentication, and Elite Chrono branding; notes admin access restriction requirement."
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 13,
+  "summary": "A website for watches",
+  "architectural_notes": [
+    "Implement user authentication to restrict watch management access",
+    "Only rafayrauf991@gmail.com should have admin access to add/manage watches"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-homepage-that-displays-a-curated-collection-of-watches-in-a-grid-layout-with-product-images-watch-names-and-prices",
+      "title": "Create a homepage that displays a curated collection of watches in a grid layout with product images, watch names, and prices",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-individual-watch-detail-pages-that-show-full-product-information-including-images-specifications-description-and-pricing",
+      "title": "Create individual watch detail pages that show full product information including images, specifications, description, and pricing",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-luxury-high-end-design-aesthetic-with-elegant-typography-premium-color-palette-avoid-blue-and-purple-sophisticated-layouts-and-refined-visual-styling-that-reflects-the-prestige-of-fine-timepieces",
+      "title": "Apply a luxury, high-end design aesthetic with elegant typography, premium color palette (avoid blue and purple), sophisticated layouts, and refined visual styling that reflects the prestige of fine timepieces",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-watch-management-interface-that-allows-users-to-add-new-watches-with-fields-for-brand-name-description-price-and-image-upload",
+      "title": "Create a watch management interface that allows users to add new watches with fields for brand, name, description, price, and image upload",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-configure-the-application-as-a-progressive-web-app-pwa-to-enable-installation-and-offline-access",
+      "title": "Configure the application as a Progressive Web App (PWA) to enable installation and offline access",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-react-query-mutation-hook-for-adding-watches-that-integrates-with-the-backend-actor-and-invalidates-the-watch-list-cache",
+      "title": "Create React Query mutation hook for adding watches that integrates with the backend actor and invalidates the watch list cache",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-layout-component-header-to-display-elite-chrono-as-the-full-brand-name-in-the-upper-left-side-instead-of-chronos",
+      "title": "Update the Layout component header to display 'Elite Chrono' as the full brand name in the upper left side instead of 'Chronos'",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-pwa-manifest-to-reflect-elite-chrono-as-the-application-name-instead-of-chronos-gallery",
+      "title": "Update PWA manifest to reflect 'Elite Chrono' as the application name instead of 'Chronos Gallery'",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-html-document-title-to-elite-chrono-for-consistent-branding-across-browser-tabs",
+      "title": "Update the HTML document title to 'Elite Chrono' for consistent branding across browser tabs",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-internet-identity-authentication-check-in-the-addwatchpage-component-to-conditionally-display-the-add-watch-form-only-when-a-user-is-logged-in",
+      "title": "Implement Internet Identity authentication check in the AddWatchPage component to conditionally display the add watch form only when a user is logged in",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-update-the-layout-component-navigation-to-only-show-the-add-watch-link-when-the-authenticated-user-s-principal-matches-the-authorized-administrator",
+      "title": "Update the Layout component navigation to only show the 'Add Watch' link when the authenticated user's principal matches the authorized administrator",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-user-friendly-error-messages-in-the-addwatchpage-when-an-unauthorized-user-attempts-to-add-a-watch-explaining-that-only-the-administrator-can-perform-this-action",
+      "title": "Display user-friendly error messages in the AddWatchPage when an unauthorized user attempts to add a watch, explaining that only the administrator can perform this action",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-remove-the-add-watch-navigation-link-from-the-layout-component-header-so-it-is-no-longer-visible-to-any-users-including-authenticated-administrators",
+      "title": "Remove the 'Add Watch' navigation link from the Layout component header so it is no longer visible to any users including authenticated administrators",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create a website for watches",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Implement backend storage for watch products with fields for name, description, price, brand, and image reference",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Make the website downloadable",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-7",
+      "summary": "Implement backend mutation method to create new watch entries with brand, name, description, price, and image data",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "status": "pending"
+    },
+    {
+      "id": "AR-8",
+      "summary": "Restrict watch management interface to only rafayrauf991@gmail.com - implement authentication and authorization",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-10",
+      "summary": "Add backend authorization to the addWatch function that validates the caller's principal matches the authorized user rafayrauf991@gmail.com before allowing watch creation",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Watch Gallery",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

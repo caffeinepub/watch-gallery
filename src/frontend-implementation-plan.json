@@ -1,0 +1,23 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Remove Add Watch navigation option from public interface",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "summary": "Remove the 'Add Watch' navigation link from the Layout component header",
+      "acceptanceCriteria": [
+        "The 'Add Watch' link is completely removed from the navigation in the Layout component",
+        "The navigation only shows the 'Collection' link",
+        "The header remains visually balanced after removing the navigation item"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "modify",
+          "description": "Remove the 'Add Watch' navigation link from the header navigation while preserving the 'Collection' link. Ensure the header maintains its luxury design aesthetic and visual balance with only one navigation item remaining."
+        }
+      ]
+    }
+  ]
+}

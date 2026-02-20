@@ -1,0 +1,16 @@
+{
+  "frontend/src/App.tsx": "Main application component that sets up TanStack Router with routes for the homepage, watch detail pages, and the new add watch page, all wrapped in a Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component providing a luxury-styled header with \"Elite Chrono\" branding in the upper left, navigation link for \"Collection\" only, and a footer with attribution and copyright information.",
+  "frontend/src/pages/HomePage.tsx": "Homepage component displaying a hero section with the hero-watches image and a responsive grid of watch cards fetched from the backend using React Query.",
+  "frontend/src/pages/WatchDetailPage.tsx": "Watch detail page component that displays full product information including image (using ExternalBlob.getDirectURL()), brand, name, description, and price with elegant luxury styling and proper error handling.",
+  "frontend/src/components/WatchCard.tsx": "Reusable watch card component that displays a single watch with image (using ExternalBlob.getDirectURL()), brand, name, and price in a clickable card that navigates to the detail page.",
+  "frontend/src/hooks/useQueries.ts": "Custom React Query hooks for fetching watch data from the backend including getAllWatches, getWatch by ID, and getWatchesByBrand.",
+  "frontend/src/index.css": "Global styles with luxury design system using OKLCH colors featuring gold, champagne, charcoal, and cream tones for both light and dark modes, avoiding blue and purple.",
+  "frontend/tailwind.config.js": "Tailwind configuration extended with luxury color palette, serif/sans font families (Playfair Display and Inter), custom shadows, and refined spacing for sophisticated watch gallery aesthetic.",
+  "frontend/src/pages/AddWatchPage.tsx": "New page component for adding watches with a luxury-styled form containing brand, name, description, price input fields, and image upload with preview and progress tracking using ExternalBlob.",
+  "frontend/src/hooks/useMutations.ts": "Custom React Query mutation hooks for adding watches to the backend, with proper loading/error states and cache invalidation.",
+  "frontend/index.html": "HTML entry point with PWA manifest link, theme color meta tag, apple-touch-icon for iOS support, and \"Elite Chrono\" as the page title.",
+  "frontend/src/main.tsx": "Application entry point with React root rendering and service worker registration for PWA functionality in production builds.",
+  "frontend/public/manifest.json": "Web app manifest file defining \"Elite Chrono\" as a PWA with standalone display mode, luxury gold theme color, and icon references.",
+  "frontend/public/service-worker.js": "Service worker implementing offline caching strategy with cache-first for static assets and network-first for API calls, enabling PWA offline functionality."
+}

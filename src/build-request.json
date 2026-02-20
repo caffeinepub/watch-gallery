@@ -1,0 +1,40 @@
+{
+  "kind": "build_request",
+  "title": "Remove Add Watch navigation option from public interface",
+  "projectName": "Elite Chrono",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-16",
+      "text": "Remove the 'Add Watch' navigation link from the Layout component header so it is no longer visible to any users including authenticated administrators",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-user-final"
+        ],
+        "quotes": [
+          "remove the add watches option for public"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The 'Add Watch' link is completely removed from the navigation in the Layout component",
+        "The navigation only shows the 'Collection' link",
+        "The header remains visually balanced after removing the navigation item"
+      ]
+    }
+  ],
+  "constraints": [
+    "Do not modify the AddWatchPage component itself - only remove the navigation link",
+    "Preserve the existing authentication and authorization logic in AddWatchPage",
+    "Maintain the luxury design aesthetic of the header"
+  ],
+  "nonGoals": [
+    "Removing the AddWatchPage route or component",
+    "Changing backend authorization logic",
+    "Modifying authentication functionality"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
